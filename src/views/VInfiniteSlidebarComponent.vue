@@ -1,147 +1,168 @@
 <template>
   <div>
-    <h1 class="title is-1">v-infinite-slidebar</h1>
-    <div>
-      <div class="doc-div">
-        <h3 id="introduction" class="title is-4 is-spaced bd-anchor-title">
-          <a href="#introduction" class="bd-anchor-link">#</a>
-          <span>Introduction</span>
-        </h3>
-        <hr class="hr" style="margin-bottom: 1em;" />
-        <p>
-          ✨ Infinite slidebar for awesome vue components ✨
-        </p>
-      </div>
-
-      <div class="doc-div">
-        <h3 id="documentation" class="title is-4 is-spaced bd-anchor-title">
-          <a href="#documentation" class="bd-anchor-link">#</a>
-          <span>Documentation</span>
-        </h3>
-        <hr class="hr" style="margin-bottom: 1em;" />
-
-        <h4 id="installation" class="title is-5 is-spaced bd-anchor-title">
-          <a href="#installation" class="bd-anchor-link">#</a>
-          <span>Installation</span>
+    <documentation-template
+      title="v-infinite-slidebar"
+      :tags="['vue', 'infinite', 'slidebar', 'plugin', 'awesome']"
+    >
+      <template v-slot:description>
+        <h4 class="subtitle is-6">
+          ✨ Infinite slide bar component for awesome vue project ✨
         </h4>
+      </template>
+
+      <template v-slot:usage>
         <pre
           v-highlightjs
-        ><code class="javascript">npm i v-infinite-slidebar</code></pre>
-
-        <h4 id="usage" class="title is-5 is-spaced bd-anchor-title">
-          <a href="#usage" class="bd-anchor-link">#</a>
-          <span>Usage</span>
-        </h4>
+        ><code class="javascript">import vue from "Vue"<br>import VInfiniteSlidebar from "v-infinite-slidebar"<br><br>Vue.component('v-infinite-slidebar', VInfiniteSlidebar)</code></pre>
+        <strong>Or</strong>
         <pre
-          v-highlightjs="basicUsageTemplate"
-        ><code class="javascript"></code></pre>
+          v-highlightjs
+          style="margin-top: 20px !important;"
+        ><code class="javascript">import VInfiniteSlidebar from "v-infinite-slidebar"<br><br>export default {
+  components: {
+    VInfiniteSlidebar
+  }
+}</code></pre>
+      </template>
 
-        <!-- DEMO -->
-        <h4 id="demo" class="title is-5 is-spaced bd-anchor-title">
-          <a href="#demo" class="bd-anchor-link">#</a>
-          <span>Demo</span>
-        </h4>
-        <visb-demo1></visb-demo1>
-        <pre v-highlightjs="demo1"><code class="javascript"></code></pre>
-      </div>
+      <template v-slot:example>
+        <div class="example-demo-container">
+          <h4 class="title is-5"># Simple</h4>
 
-      <div class="doc-div">
-        <h3 id="api" class="title is-4 is-spaced bd-anchor-title">
-          <a href="#api" class="bd-anchor-link">#</a>
-          <span>API</span>
-        </h3>
-        <hr class="hr" style="margin-bottom: 1em;" />
-        <div class="table-container">
-          <table class="table is-bordered">
-            <thead>
-              <tr>
-                <th>Props</th>
-                <th>Type</th>
-                <th>Default value</th>
-                <th>Description</th>
-              </tr>
-            </thead>
-
-            <tbody>
-              <tr>
-                <td><code style="white-space: nowrap;">slideBarStyle</code></td>
-                <td><code style="white-space: nowrap;">Object</code></td>
-                <td>
-                  <code style="white-space: nowrap;"><i>None</i></code>
-                </td>
-                <td>
-                  This is the description of the prop
-                </td>
-              </tr>
-              <tr>
-                <td><code style="white-space: nowrap;">duration</code></td>
-                <td><code style="white-space: nowrap;">String</code></td>
-                <td><code style="white-space: nowrap;">15s</code></td>
-                <td>
-                  This is the description of the prop
-                </td>
-              </tr>
-              <tr>
-                <td><code style="white-space: nowrap;">direction</code></td>
-                <td><code style="white-space: nowrap;">String</code></td>
-                <td><code style="white-space: nowrap;">normal</code></td>
-                <td>
-                  This is the description of the prop
-                </td>
-              </tr>
-              <tr>
-                <td><code style="white-space: nowrap;">delay</code></td>
-                <td><code style="white-space: nowrap;">String</code></td>
-                <td><code style="white-space: nowrap;">0s</code></td>
-                <td>
-                  This is the description of the prop
-                </td>
-              </tr>
-              <tr>
-                <td><code style="white-space: nowrap;">paused</code></td>
-                <td><code style="white-space: nowrap;">Boolean</code></td>
-                <td><code style="white-space: nowrap;">false</code></td>
-                <td>
-                  This is the description of the prop
-                </td>
-              </tr>
-            </tbody>
-          </table>
+          <v-infinite-slidebar
+            :slideBarStyle="{
+              background: 'rgb(245 212 199)',
+              'padding-top': '5px',
+              'padding-bottom': '5px',
+            }"
+          >
+            <span style="color: rgb(162 65 25)">I'm a simple example.</span>
+          </v-infinite-slidebar>
+          <pre
+            style="padding-bottom: 20px;"
+            v-highlightjs
+          ><code class="javascript">{{simpleDemo}}</code></pre>
         </div>
-      </div>
-    </div>
+        <div class="example-demo-container">
+          <h4 class="title is-5"># Props</h4>
+
+          <v-infinite-slidebar
+            :slideBarStyle="{
+              background: 'rgb(245 212 199)',
+              'padding-top': '5px',
+              'padding-bottom': '5px',
+            }"
+            duration="8s"
+            direction="reverse"
+          >
+            <span style="color: rgb(162 65 25)"
+              >I'm an example playing with props.</span
+            >
+          </v-infinite-slidebar>
+          <pre
+            style="padding-bottom: 20px;"
+            v-highlightjs
+          ><code class="javascript">{{propsDemo}}</code></pre>
+        </div>
+      </template>
+
+      <template v-slot:props-options>
+        <b-table bordered :data="data">
+          <template slot-scope="props">
+            <b-table-column field="name" label="Name">
+              <span>
+                <code>{{ props.row.name }}</code>
+              </span>
+            </b-table-column>
+
+            <b-table-column field="type" label="Type">
+              <span>
+                <code>{{ props.row.type }}</code>
+              </span>
+            </b-table-column>
+
+            <b-table-column field="default" label="Default">
+              <span>
+                <code>{{ props.row.default }}</code>
+              </span>
+            </b-table-column>
+
+            <b-table-column field="description" label="Description">
+              <span>
+                {{ props.row.description }}
+              </span>
+            </b-table-column>
+          </template>
+        </b-table>
+      </template>
+    </documentation-template>
   </div>
 </template>
 
 <script>
-import VisbDemo1 from "@/components/VInfiniteSlidebar/VInfiniteSlidebarDemo1";
+import VInfiniteSlidebar from "v-infinite-slidebar";
+import DocumentationTemplate from "@/views/DocumentationTemplate";
 
 export default {
   name: "VInfiniteSlidebarComponent",
   components: {
-    VisbDemo1,
+    DocumentationTemplate,
+    VInfiniteSlidebar,
   },
   data() {
     return {
-      basicUsageTemplate: `<template>
-  <v-infinite-slidebar>
-    <span>Item1</span>
-    <span>Item2</span>
-    <span>Item3</span>
-    <span>Item4</span>
-    <span>Item5</span>
-  </v-infinite-slidebar>
-</template>`,
-      demo1: `<v-infinite-slidebar
+      data: [
+        {
+          name: "slideBarStyle",
+          type: "Obect",
+          default: "None",
+          description: "Style that will be applied to the component.",
+        },
+        {
+          name: "duration",
+          type: "String",
+          default: "15s",
+          description: "Duration of the animation.",
+        },
+        {
+          name: "direction",
+          type: "String",
+          default: "normal",
+          description:
+            "Direction of the animation, you can also use 'reverse' for example.",
+        },
+        {
+          name: "delay",
+          type: "String",
+          default: "0s",
+          description: "Delay before the animation starts.",
+        },
+        {
+          name: "paused",
+          type: "Boolean",
+          default: "false",
+          description: "Stop the animation when set to true",
+        },
+      ],
+      simpleDemo: `<v-infinite-slidebar
   :slideBarStyle="{
-    background: '#42b883',
-    color: 'white',
-    'font-weight': 'bold',
-    padding: '5px 0',
+    background: 'rgb(245 212 199)',
+    'padding-top': '5px',
+    'padding-bottom': '5px',
   }"
-  duration="7s"
 >
-  <span>This is a message !</span>
+  <span style="color: rgb(162 65 25)">I'm a simple example.</span>
+</v-infinite-slidebar>`,
+      propsDemo: `<v-infinite-slidebar
+  :slideBarStyle="{
+    background: 'rgb(245 212 199)',
+    'padding-top': '5px',
+    'padding-bottom': '5px',
+  }"
+  duration="8s"
+  direction="reverse"
+>
+  <span style="color: rgb(162 65 25)">I'm an example playing with props.</span>
 </v-infinite-slidebar>`,
     };
   },
@@ -156,6 +177,12 @@ export default {
   padding-bottom: 20px !important;
 }
 pre {
+  margin-bottom: 20px;
+}
+.example-demo-container {
+  margin-bottom: 20px;
+}
+.slide-container {
   margin-bottom: 20px;
 }
 </style>
