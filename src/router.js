@@ -11,24 +11,20 @@ import VInfiniteSlidebarComponent from "./views/VInfiniteSlidebarComponent";
 Vue.use(Router);
 
 export default new Router({
-  mode: "history",
-  base: process.env.BASE_URL,
-  routes: [
-    {
-      path: "/",
-      component: MainLayout,
-      children: [
-        {
-          path: "",
-          name: "AboutMe",
-          component: AboutMe,
-        },
-        {
-          path: "v-infinite-slidebar",
-          name: "VInfiniteSlidebarComponent",
-          component: VInfiniteSlidebarComponent,
-        },
-      ],
-    },
-  ],
+  mode: "hash",
+  routes: [{
+    path: "/",
+    component: MainLayout,
+    children: [{
+        path: "",
+        name: "AboutMe",
+        component: AboutMe,
+      },
+      {
+        path: "v-infinite-slidebar",
+        name: "VInfiniteSlidebarComponent",
+        component: VInfiniteSlidebarComponent,
+      },
+    ],
+  }, ],
 });
