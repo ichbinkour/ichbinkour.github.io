@@ -7,7 +7,7 @@
     </header>
 
     <main>
-      <slot name="description" class="description"> </slot>
+      <slot name="description" class="description"></slot>
 
       <div class="container">
         <section>
@@ -15,6 +15,8 @@
             tag
           }}</b-tag>
         </section>
+
+        <slot name="code-labels"></slot>
       </div>
 
       <hr style="margin-bottom: 1em;" />
@@ -89,5 +91,26 @@ export default {
 }
 .hljs-name {
   color: #5bec95;
+}
+.code-labels {
+  a {
+    margin-right: 10px;
+  }
+  margin-top: 20px;
+}
+.bd-anchor-link {
+  padding-right: 10px;
+}
+.doc-div {
+  padding-bottom: 20px !important;
+}
+pre {
+  margin-bottom: 20px;
+}
+.example-demo-container {
+  margin-bottom: 20px;
+}
+.slide-container {
+  margin-bottom: 20px;
 }
 </style>

@@ -10,6 +10,36 @@
         </h4>
       </template>
 
+      <template v-slot:code-labels>
+        <div class="code-labels">
+          <a
+            data-v-2eedca07=""
+            href="https://npmjs.com/package/v-infinite-slidebar"
+            ><img
+              data-v-2eedca07=""
+              src="https://img.shields.io/npm/v/v-infinite-slidebar.svg"
+              alt="NPM
+            version"
+          /></a>
+          <a
+            data-v-2eedca07=""
+            href="https://npmjs.com/package/v-infinite-slidebar"
+            ><img
+              data-v-2eedca07=""
+              src="https://img.shields.io/npm/dm/v-infinite-slidebar.svg"
+              alt="NPM downloads"
+          /></a>
+          <a
+            data-v-2eedca07=""
+            href="https://www.npmjs.com/package/v-infinite-slidebar"
+            ><img
+              data-v-2eedca07=""
+              src="https://img.shields.io/npm/l/v-infinite-slidebar.svg"
+              alt="License"
+          /></a>
+        </div>
+      </template>
+
       <template v-slot:usage>
         <pre
           v-highlightjs
@@ -169,20 +199,4 @@ export default {
 };
 </script>
 
-<style lang="scss">
-.bd-anchor-link {
-  padding-right: 10px;
-}
-.doc-div {
-  padding-bottom: 20px !important;
-}
-pre {
-  margin-bottom: 20px;
-}
-.example-demo-container {
-  margin-bottom: 20px;
-}
-.slide-container {
-  margin-bottom: 20px;
-}
-</style>
+<style lang="scss"></style>
